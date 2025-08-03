@@ -99,6 +99,6 @@ def abhinav_RGBtoGray_RGBPlanes_RGBtoBW(imgg, choice, gray_logic=1):
 
 
 # Example usage
-abhinav_RGBtoGray_RGBPlanes_RGBtoBW("python.jpg", choice=5, gray_logic=1)
+abhinav_RGBtoGray_RGBPlanes_RGBtoBW("python.jpg", choice=4, gray_logic=1)
 
 
